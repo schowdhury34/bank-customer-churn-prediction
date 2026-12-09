@@ -1,9 +1,9 @@
 # Data-Centric Bank Customer Churn Prediction
 
-[![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-M.Tech%20AI%20Thesis-1F4E79?style=flat-square)](https://iitj.ac.in/)
-[![IEEE NELE 2025](https://img.shields.io/badge/IEEE%20NELE%202025-Accepted%20%26%20Presented-2E7D32?style=flat-square)](#publications)
+[![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-MTech%20AI%20Thesis-1F4E79?style=flat-square)](https://iitj.ac.in/)
+[![IEEE NELE 2025](https://img.shields.io/badge/IEEE%20NELE%202025-Accepted-2E7D32?style=flat-square)](#publications)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#setup-and-reproducibility)
-[![Models](https://img.shields.io/badge/Models-LightGBM%20%7C%20XGBoost%20%7C%20SHAP-FF6F00?style=flat-square)](#key-results)
+[![Models](https://img.shields.io/badge/Stack-LightGBM%20XGBoost%20SHAP-FF6F00?style=flat-square)](#key-results)
 
 **M.Tech Thesis Project | Indian Institute of Technology (IIT) Jodhpur**
 
