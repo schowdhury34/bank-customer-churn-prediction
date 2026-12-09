@@ -7,6 +7,7 @@
 thesis/
 papers/
 presentation/
+code_miniature/
 
 # ── Processed / generated data (viewers should derive these via notebooks) ───
 data/processed/

@@ -76,14 +76,10 @@ The framework addresses three structural problems in real banking data:
 bank-customer-churn-prediction/
 │
 ├── data/
-│   ├── raw/
-│   │       Churn_Modelling.csv              # Original Kaggle dataset (~10,000 records)
-│   └── processed/
-│           train_augmented.csv              # SMOTE-augmented training set
-│           test_original.csv               # Held-out test set (unmodified)
-│           Churn_Data_Augmented_Processed.csv
+│   └── raw/
+│           Churn_Modelling.csv              # Original Kaggle dataset (~10,000 records)
 │
-├── notebooks/
+├── notebooks/                               # Jupyter notebooks + companion .py exports
 │   ├── phase1/
 │   │       01_Data_Engineering_Phase1A.ipynb     # EDA, feature engineering, SMOTE
 │   │       02_Model_Benchmarking_Phase1B.ipynb   # 5-classifier benchmarking
@@ -125,22 +121,10 @@ bank-customer-churn-prediction/
 │           05_Cost_Sensitive_Churn_Model_phase2_cost_sensitive_results.csv
 │           06_ablation_hybrid_threshold_colab_phase2_ablation_results.csv
 │
-├── papers/
-│   ├── paper1_model_comparison/            # IEEE NELEX 2026 (Published on IEEE Xplore)
-│   └── paper2_hybrid_model/               # Hybrid ensemble & threshold optimization study
-│
-├── presentation/
-│       Samrat_M25AI1077_Thesis_FINAL_20slides.pptx   # Final viva presentation
-│       Speaker_Notes_All_20_Slides.md                 # Speaker notes
-│
-├── thesis/
-│       Samrat_M25AI1077_Thesis_FINAL_v5_.docx         # Final thesis document
-│       Samrat_M25AI1077_Thesis_FINAL_v5_.pdf          # PDF version
-│       turnintin_similarity_report_*.pdf               # Turnitin plagiarism report
-│       turnintin_AI_Writing_report_*.pdf               # Turnitin AI writing report
-│
 └── requirements.txt                        # Python dependencies
 ```
+
+> *Note: Processed SMOTE datasets (`data/processed/`) are generated automatically when running `01_Data_Engineering_Phase1A.ipynb`. Full thesis documents and presentation slides are excluded from the public repository.*
 
 ---
 
@@ -180,7 +164,7 @@ notebooks/phase2/06_ablation_hybrid_threshold_colab_phase2.ipynb
 
 ### Dataset
 
-The project uses the publicly available [Bank Customer Churn Prediction dataset](https://www.kaggle.com/datasets/gauravtopre/bank-customer-churn-dataset) from Kaggle (~10,000 anonymised records). Place `Churn_Modelling.csv` in `data/raw/` before running the pipeline.
+The project uses the publicly available [Bank Customer Churn Prediction dataset](https://www.kaggle.com/datasets/gauravtopre/bank-customer-churn-dataset) from Kaggle (~10,000 anonymised records), which is already included at `data/raw/Churn_Modelling.csv`.
 
 ---
 
