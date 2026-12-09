@@ -1,5 +1,10 @@
 # Data-Centric Bank Customer Churn Prediction
 
+[![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-M.Tech%20AI%20Thesis-1F4E79?style=flat-square)](https://iitj.ac.in/)
+[![IEEE NELE 2025](https://img.shields.io/badge/IEEE%20NELE%202025-Accepted%20%26%20Presented-2E7D32?style=flat-square)](#publications)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#setup-and-reproducibility)
+[![Models](https://img.shields.io/badge/Models-LightGBM%20%7C%20XGBoost%20%7C%20SHAP-FF6F00?style=flat-square)](#key-results)
+
 **M.Tech Thesis Project | Indian Institute of Technology (IIT) Jodhpur**
 
 | | |
@@ -48,6 +53,13 @@ The framework addresses three structural problems in real banking data:
 
 **SHAP finding:** Age (45–60 bracket) and Tenure-to-Age Ratio are the two strongest global churn drivers.
 
+### Visual Highlights
+
+| Global SHAP Feature Impact | Cost-Sensitive Threshold Optimisation (τ = 0.06) |
+| :---: | :---: |
+| <img src="results/figures/04_SHAP_Explainability_Phase2_shap_summary_plot.png" alt="SHAP Summary Plot" width="420" /> | <img src="results/figures/05_Cost_Sensitive_Churn_Model_phase2_cost_optimization_curve.png" alt="Cost Optimization Curve" width="420" /> |
+| *Age, Tenure-to-Age Ratio, and Activity dominate churn risk* | *Minimises total financial loss to $730,500 at 0.948 Recall* |
+
 ---
 
 ## Publications
@@ -61,7 +73,7 @@ The framework addresses three structural problems in real banking data:
 ## Repository Structure
 
 ```text
-Customer_Churn_Thesis/
+bank-customer-churn-prediction/
 │
 ├── data/
 │   ├── raw/
@@ -142,8 +154,8 @@ Customer_Churn_Thesis/
 
 ```bash
 # Clone the repository
-git clone https://github.com/schowdhury34/bank-customer-churn-prediction
-cd Customer_Churn_Thesis
+git clone https://github.com/schowdhury34/bank-customer-churn-prediction.git
+cd bank-customer-churn-prediction
 
 # Install dependencies
 pip install -r requirements.txt
