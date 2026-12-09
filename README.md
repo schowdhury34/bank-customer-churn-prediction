@@ -1,7 +1,7 @@
 # Data-Centric Bank Customer Churn Prediction
 
 [![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-MTech%20AI%20Thesis-1F4E79?style=flat-square)](https://iitj.ac.in/)
-[![IEEE NELE 2025](https://img.shields.io/badge/IEEE%20NELE%202025-Accepted-2E7D32?style=flat-square)](#publications)
+[![IEEE NELEX 2026](https://img.shields.io/badge/IEEE%20NELEX%202026-Published-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11590172)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#setup-and-reproducibility)
 [![Models](https://img.shields.io/badge/Stack-LightGBM%20XGBoost%20SHAP-FF6F00?style=flat-square)](#key-results)
 
@@ -62,11 +62,11 @@ The framework addresses three structural problems in real banking data:
 
 ---
 
-## Publications
+## Publication
 
-1. **Samrat Chowdhury and Nishant Kumar**, "A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing," *IEEE NELE 2025 Conference (NELE26000062)*, VIT Vellore, India. **[Accepted and Presented | Paper ID: 2522]**
-
-2. **Samrat Chowdhury and Nishant Kumar**, "Data-Centric Churn Prediction in Retail Banking Using Hybrid Ensemble Learning and Threshold Optimization," submitted to *2nd IEEE International Conference on Renewable Energy and Sustainable E-Mobility (RESEM-2026)*, MANIT Bhopal, India. **[Under Review | Paper ID: 1025]**
+- **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, 08–10 May 2026 (added to IEEE Xplore 13 July 2026).
+  - **IEEE Xplore:** [ieeexplore.ieee.org/document/11590172](https://ieeexplore.ieee.org/document/11590172)
+  - **DOI:** [10.1109/NELeX69209.2026.11590172](https://doi.org/10.1109/NELeX69209.2026.11590172)
 
 ---
 
@@ -126,8 +126,8 @@ bank-customer-churn-prediction/
 │           06_ablation_hybrid_threshold_colab_phase2_ablation_results.csv
 │
 ├── papers/
-│   ├── paper1_model_comparison/            # IEEE NELE 2025 (Accepted)
-│   └── paper2_hybrid_model/               # IEEE RESEM 2026 (Under Review)
+│   ├── paper1_model_comparison/            # IEEE NELEX 2026 (Published on IEEE Xplore)
+│   └── paper2_hybrid_model/               # Hybrid ensemble & threshold optimization study
 │
 ├── presentation/
 │       Samrat_M25AI1077_Thesis_FINAL_20slides.pptx   # Final viva presentation
