@@ -2,6 +2,7 @@
 
 [![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-MTech%20AI%20Thesis-1F4E79?style=flat-square)](https://iitj.ac.in/)
 [![IEEE NELEX 2026](https://img.shields.io/badge/IEEE%20NELEX%202026-Published-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11590172)
+[![IEEE INDICON 2026](https://img.shields.io/badge/IEEE%20INDICON%202026-Presented-00629B?style=flat-square&logo=ieee&logoColor=white)](#publications)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#setup-and-reproducibility)
 [![Models](https://img.shields.io/badge/Stack-LightGBM%20XGBoost%20SHAP-FF6F00?style=flat-square)](#key-results)
 
@@ -62,11 +63,13 @@ The framework addresses three structural problems in real banking data:
 
 ---
 
-## Publication
+## Publications
 
-- **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, 08–10 May 2026 (added to IEEE Xplore 13 July 2026).
-  - **IEEE Xplore:** [ieeexplore.ieee.org/document/11590172](https://ieeexplore.ieee.org/document/11590172)
-  - **DOI:** [10.1109/NELeX69209.2026.11590172](https://doi.org/10.1109/NELeX69209.2026.11590172)
+1. **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, 08–10 May 2026 (added to IEEE Xplore 13 July 2026). — **`Published`**
+   - **IEEE Xplore:** [ieeexplore.ieee.org/document/11590172](https://ieeexplore.ieee.org/document/11590172)
+   - **DOI:** [10.1109/NELeX69209.2026.11590172](https://doi.org/10.1109/NELeX69209.2026.11590172)
+
+2. **Samrat Chowdhury**, Nisha Chowdhury, and Nishant Kumar, *"Data-Centric Churn Prediction in Retail Banking Using Hybrid Ensemble Learning and Threshold Optimization,"* **23rd IEEE India Council International Conference (IEEE INDICON 2026)**, Sri Sairam Engineering College, Chennai, India, 18–20 December 2026 (IEEE Conference Record `#72446`). — **`Accepted & Presented`**
 
 ---
 
